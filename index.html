@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>疯狂的港硕 CRAZY MASTER — 一天五件小事的心理恐怖</title>
+<meta name="description" content="《疯狂的港硕》是一款第一人称心理恐怖独立游戏。从上午九点到傍晚七点，一天之内五段各自独立的荒诞遭遇。无战斗、无死亡、无血腥——恐怖来自规则本身。">
+<meta name="theme-color" content="#060606">
+<script>document.documentElement.classList.add('js');</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="疯狂的港硕 CRAZY MASTER — 第一人称心理恐怖">
+<meta property="og:description" content="从上午九点到傍晚七点，五件本该是「小事」的遭遇，被一点一点放大成走不出去的困境。">
+<link rel="stylesheet" href="assets/css/style.css?v=20261204f">
+<link rel="stylesheet" href="assets/css/deck.css?v=20261204f">
+<noscript><style>
+.vid__play{display:none}
+.deck__fallback{
+  display:flex!important;position:fixed;inset:0;z-index:200;
+  align-items:center;justify-content:center;padding:48px;text-align:center;
+  background:#060606;color:#B9B3A5;
+}
+</style></noscript>
+</head>
+<body class="deck" data-total="14">
+
+<!-- 背景：竖纹 + 红光 + 暗角 -->
+<div class="bg" aria-hidden="true">
+  <span class="bg__bands"></span>
+  <span class="bg__glow bg__glow--a"></span>
+  <span class="bg__glow bg__glow--b"></span>
+</div>
+<div class="grain" aria-hidden="true"></div>
+<p class="rail" aria-hidden="true">CRAZY MASTER&nbsp;&nbsp;／&nbsp;&nbsp;疯狂的港硕&nbsp;&nbsp;／&nbsp;&nbsp;09:00—19:00</p>
+
+<!-- ============ 顶栏 ============ -->
+<header class="topbar" id="topbar">
+  <button class="brand" data-go="0" aria-label="回到封面">
+    <span class="brand__mark" aria-hidden="true">港</span>
+    <span class="brand__txt">
+      <b>疯狂的港硕</b>
+      <i class="mono">CRAZY MASTER</i>
+    </span>
+  </button>
+
+  <div class="topbar__right">
+    <span class="topbar__count mono"><b id="countNow">01</b><i>/</i><span id="countAll">14</span></span>
+    <button class="tbtn" id="tocBtn" aria-expanded="false" aria-controls="toc">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>目录</span>
+    </button>
+    <button class="tbtn tbtn--home" id="homeBtn" data-go="0" aria-label="回到封面">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>首页</span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ 舞台 ============ -->
+<main class="stage" id="stage">
+
+  <!-- ---------- 00 封面 ---------- -->
+  <section class="slide slide--hero is-active" data-pos="cur" data-title="封面" data-sec="开场" aria-label="封面">
+    <article class="card">
+      <div class="card__inner hero__grid">
+        <div class="hero__text">
+          <p class="kick"><span class="kick__dot"></span>第一人称心理恐怖 · 独立游戏 · 开发中</p>
+
+          <h1 class="hero__title">
+            <span class="t1">疯狂</span><span class="t2">的</span><span class="t3">港硕</span>
+          </h1>
+
+          <p class="hero__en"><span>CRAZY</span><i>/</i><span>MASTER</span></p>
+
+          <p class="hero__claim">一天之内，五件本该是<mark>小事</mark>的事。</p>
+
+          <p class="hero__lead">你是一名来香港读硕士的内地学生。从早上九点到傍晚七点，你只是在过很普通的一天。<span class="hero__more">：吃早餐、取快递、赶高铁、打车、坐小巴回家。没有怪物，没有血，没有跳吓——但每一件小事都没能顺利结束。</span></p>
+
+          <div class="hero__actions">
+            <button class="btn btn--red" data-go="2">读这个故事</button>
+            <button class="btn btn--line" data-go="10">看实机画面</button>
+          </div>
+
+          <p class="hero__tags mono">无战斗 · 无死亡 · 无血腥 · 粤语原声 ＋ 普通话字幕</p>
+
+          <p class="hero__hint mono" aria-hidden="true">
+            <span class="hint--desk">点一下卡片 ／ 这张会滑到后面 ／ 底部刻度可直达</span>
+            <span class="hint--mob">上下滑动翻页 ／ 底部刻度可直达</span>
+          </p>
+        </div>
+
+        <figure class="poster">
+          <span class="poster__clip" aria-hidden="true"><i></i></span>
+          <div class="poster__box">
+            <div class="poster__mat">
+              <img src="assets/img/title-screen.jpg" alt="游戏主界面：线索板底色、红绳与图钉固定的照片" width="864" height="472" loading="eager">
+              <span class="poster__sticker">DEV<br><b>BUILD</b></span>
+            </div>
+          </div>
+          <figcaption class="poster__cap mono">开发中画面 ／ 第一章 CASH ONLY</figcaption>
+        </figure>
+      </div>
+
+      <dl class="facts">
+        <div><dt class="mono">类型</dt><dd>心理恐怖 · 叙事</dd></div>
+        <div><dt class="mono">视角</dt><dd>第一人称</dd></div>
+        <div><dt class="mono">结构</dt><dd>五章独立 · 不共享进度</dd></div>
+        <div><dt class="mono">时长</dt><dd>单章 8—15 分钟</dd></div>
+        <div><dt class="mono">语言</dt><dd>粤语原声 ＋ 普通话字幕</dd></div>
+        <div><dt class="mono">平台</dt><dd>PC（Unity）</dd></div>
+      </dl>
+
+      <span class="spark spark--a" aria-hidden="true"></span>
+      <span class="spark spark--b" aria-hidden="true"></span>
+      <span class="spark spark--c" aria-hidden="true"></span>
+    </article>
+  </section>
+
+  <!-- ---------- 01 概览 ---------- -->
+  <section class="slide" data-pos="next" data-off="1" data-title="这是什么游戏" data-sec="概览" aria-label="这是什么游戏">
+    <article class="card">
+      <header class="card__top">
+        <span class="strip"><span class="strip__p"><i></i></span><span class="strip__t"><b>01</b>这是什么游戏</span></span>
+        <div class="card__tools">
+          <span class="card__pg mono"></span>
+          <button class="card__home" data-go="0" aria-label="回到封面">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            首页
+          </button>
+        </div>
+      </header>
+
+      <div class="card__body">
+        <div class="head__body">
+          <h2 class="head__title">一款没有怪物的<em>恐怖</em>游戏</h2>
+          <p class="head__note">《疯狂的港硕》由五个互相独立的第一人称章节组成。每一章发生在香港一个再普通不过的场所：旧区冰室、社区快递驿站、高铁站、的士车厢、绿顶专线小巴。每一章里，你只做一件事——把一件日常小事办完。</p>
+        </div>
+
+        <div class="ov__grid">
+          <article class="ov__item">
+            <p class="ov__lab mono"><b>A</b>设计原则</p>
+            <h3>恐怖来自规则，<br>不来自敌人</h3>
+            <p>所有不合理都以「流程」「规定」「制度」的面貌出现，并且始终礼貌、温和、不容商量。没有人威胁你，没有人追你，你只是被卡在原地，一遍遍重来。</p>
+          </article>
+
+          <article class="ov__item">
+            <p class="ov__lab mono"><b>B</b>取材</p>
+            <h3>每一章都对应<br>一种真实经验</h3>
+            <p>收不了款的收银台、永远不对的取件码、突然失效的攻略、无法协商的司机、按不响的落车钟。它们都来自同一种感受：明明按规矩做了，事情却办不成。</p>
+          </article>
+
+          <article class="ov__item">
+            <p class="ov__lab mono"><b>C</b>手法</p>
+            <h3>它不吓你，<br>让你自己想明白</h3>
+            <p>关键的东西从不突然出现，而是从第一帧就摆在那里——一张红纸、一个红色标记、一个按钮。真正的恐怖来自你意识到：它一直都在，而你一直没当回事。</p>
+          </article>
+        </div>
+
+        <div class="bubble">
+          <p class="bubble__txt">「答案一直在那里，只是主角从不认为与自己有关。」</p>
+          <p class="bubble__sign mono">全作核心设计原则</p>
+        </div>
+
+        <ul class="nope">
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 11 l5 6 L17 3" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><b>无战斗</b><span>没有武器，也没有敌人</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 11 l5 6 L17 3" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><b>无死亡</b><span>不会 Game Over，只会更糟</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 11 l5 6 L17 3" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><b>无血腥</b><span>全程没有一滴血</span></li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 11 l5 6 L17 3" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><b>无跳吓</b><span>不突然出现，不突然响</span></li>
+        </ul>
+      </div>
+
+      <button class="card__next" data-dir="1" aria-label="下一页"><span class="mono">NEXT</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </article>
+  </section>
+
+  <!-- ---------- 02 故事 ---------- -->
+  <section class="slide" data-pos="next" data-off="2" data-title="一天，五件小事" data-sec="故事" aria-label="故事">
+    <article class="card">
+      <header class="card__top">
+        <span class="strip strip--alt"><span class="strip__p"><i></i></span><span class="strip__t"><b>02</b>故事</span></span>
+        <div class="card__tools">
+          <span class="card__pg mono"></span>
+          <button class="card__home" data-go="0" aria-label="回到封面">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            首页
+          </button>
+        </div>
+      </header>
+
+      <div class="card__body">
+        <div class="head__body">
+          <h2 class="head__title">一天，五件<em>小事</em></h2>
+          <p class="head__note">五章发生在同一天，从上午九点到傍晚七点。但它们并不连成一条剧情线：你可以按任意顺序进入，每一章都是一段可以单独成立的一天切片。</p>
+        </div>
+
+        <div class="story__cols">
+          <div class="story__col">
+            <h3 class="h3">你是谁</h3>
+            <p>一个来香港读硕士的内地学生。会说普通话，听得懂一点粤语，熟悉手机支付，习惯用攻略解决问题。你并不特别，也没有任何特殊能力——这正是它成立的前提。</p>
+          </div>
+          <div class="story__col">
+            <h3 class="h3">这一天怎么过</h3>
+            <p>早上出门吃早餐，中午去驿站取件，下午赶高铁返程，傍晚在雨里打车，深夜坐小巴回家。五个地点，五件必须办完的小事。每章开始时时间就定格了；角落一张米白标签纸告诉你现在是几点，它不会走。</p>
+          </div>
+          <div class="story__col">
+            <h3 class="h3">它想说的是</h3>
+            <p>不是「香港很可怕」，也不是「读书很苦」。它想说的是那种更普遍的经验：你完全遵守了规则，也完全按要求做了，可你还是被留在了原地。而当你想解释这件事时，你发现没有任何东西可以证明你曾经在这里。</p>
+          </div>
+        </div>
+
+        <div class="road">
+          <p class="road__lab mono">ONE DAY ／ 09:00 — 19:00 ／ 五章各自独立，任意顺序进入</p>
+          <ol class="road__list">
+            <li class="road__item">
+              <span class="road__dot" aria-hidden="true"></span>
+              <span class="road__time mono">09:00</span>
+              <span class="road__name">只收现金</span>
+              <span class="road__place">旧区冰室 · 雨天</span>
+            </li>
+            <li class="road__item">
+              <span class="road__dot" aria-hidden="true"></span>
+              <span class="road__time mono">11:00</span>
+              <span class="road__name">取不走的快递</span>
+              <span class="road__place">社区快递驿站</span>
+            </li>
+            <li class="road__item">
+              <span class="road__dot" aria-hidden="true"></span>
+              <span class="road__time mono">14:00</span>
+              <span class="road__name">糟糕的返程</span>
+              <span class="road__place">深港高铁站</span>
+            </li>
+            <li class="road__item">
+              <span class="road__dot" aria-hidden="true"></span>
+              <span class="road__time mono">17:00</span>
+              <span class="road__name">无法沟通的出租车</span>
+              <span class="road__place">的士车厢 · 雨夜</span>
+            </li>
+            <li class="road__item">
+              <span class="road__dot" aria-hidden="true"></span>
+              <span class="road__time mono">19:00</span>
+              <span class="road__name">有落</span>
+              <span class="road__place">绿顶专线小巴 · 深夜</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <button class="card__next" data-dir="1" aria-label="下一页"><span class="mono">NEXT</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </article>
+  </section>
+
+  <!-- ---------- 03 第一章 ---------- -->
+  <section class="slide" data-pos="next" data-off="3" data-num="01" data-title="第一章 · 只收现金" data-sec="五个章节" aria-label="第一章 只收现金">
+    <article class="card">
+      <header class="card__top">
+        <span class="strip"><span class="strip__p"><i></i></span><span class="strip__t"><b>03</b>五章 · 第一章</span></span>
+        <div class="card__tools">
+          <span class="card__pg mono"></span>
+          <button class="card__home" data-go="0" aria-label="回到封面">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            首页
+          </button>
+        </div>
+      </header>
+
+      <div class="card__body">
+        <div class="ch">
+          <div class="ch__card">
+            <span class="ch__tape" aria-hidden="true"></span>
+            <p class="ch__idx mono">CHAPTER</p>
+            <p class="ch__no">01</p>
+            <p class="ch__time">09:00</p>
+            <p class="ch__place">旧区冰室 · 雨天上午</p>
+            <span class="ch__stamp">规则恐怖</span>
+            <p class="ch__evi mono">EVIDENCE 01 / 05</p>
+          </div>
+          <div class="ch__main">
+            <h3 class="ch__title">只收现金<em class="mono">CASH ONLY</em></h3>
+            <p class="ch__what">上午九点，下着雨。你躲进旧区一家冰室吃早餐。结账时，微信不行，支付宝不行，八达通不行，信用卡也不行。老板一直笑着，让你再试一次。</p>
+            <div class="ch__why">
+              <p class="lab mono">恐怖在哪</p>
+              <p>收银台后那张写着「CASH ONLY」的红纸，从这一章的第一帧就贴在那里。它之所以让人发冷，不是因为出现得突然，而是因为你从头到尾都不认为它跟自己有关。</p>
+            </div>
+            <div class="ch__do">
+              <p class="lab lab--arrow mono">你会做什么</p>
+              <p>四次支付，四次失败。每失败一次，就有一层环境音被永久抽走：先是电视新闻，然后是吊扇、咀嚼声，最后是全部声音。</p>
+            </div>
+            <ul class="ch__keys">
+              <li>褪色红纸</li><li>无热气的早餐</li><li>吊扇</li><li>老电视</li><li>门铃铛</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <button class="card__next" data-dir="1" aria-label="下一页"><span class="mono">NEXT</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </article>
+  </section>
+
+  <!-- ---------- 04 第二章 ---------- -->
+  <section class="slide" data-pos="next" data-off="3" data-num="02" data-title="第二章 · 取不走的快递" data-sec="五个章节" aria-label="第二章 取不走的快递">
+    <article class="card">
+      <header class="card__top">
+        <span class="strip strip--alt"><span class="strip__p"><i></i></span><span class="strip__t"><b>03</b>五章 · 第二章</span></span>
+        <div class="card__tools">
+          <span class="card__pg mono"></span>
+          <button class="card__home" data-go="0" aria-label="回到封面">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            首页
+          </button>
+        </div>
+      </header>
+
+      <div class="card__body">
+        <div class="ch ch--rev">
+          <div class="ch__card">
+            <span class="ch__tape" aria-hidden="true"></span>
+            <p class="ch__idx mono">CHAPTER</p>
+            <p class="ch__no">02</p>
+            <p class="ch__time">11:00</p>
+            <p class="ch__place">社区快递驿站 · 上午</p>
+            <span class="ch__stamp">身份焦虑</span>
+            <p class="ch__evi mono">EVIDENCE 02 / 05</p>
+          </div>
+          <div class="ch__main">
+            <h3 class="ch__title">取不走的快递<em class="mono">PARCEL</em></h3>
+            <p class="ch__what">你去驿站取件。保管费十块，只收现金。你跑去便利店买瓶饮料换零钱，回来重新排队，把取件码递上去。包裹不对，换一个，还是不对。</p>
+            <div class="ch__why">
+              <p class="lab mono">恐怖在哪</p>
+              <p>这一章不吓人，它剥夺信息。手机里只剩一串取件码，你拿不出任何东西证明「这个包裹是我的」。第三次之后，标签上出现了你自己的名字，站长抬头说：你一直都喺度。</p>
+            </div>
+            <div class="ch__do">
+              <p class="lab lab--arrow mono">你会做什么</p>
+              <p>三次提交。它由次数驱动，不由包裹编号驱动——你选哪个都不会对。</p>
+            </div>
+            <ul class="ch__keys">
+              <li>取件码</li><li>HK$10 硬币</li><li>可替换标签</li><li>扫码枪</li><li>玻璃门上的人影</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <button class="card__next" data-dir="1" aria-label="下一页"><span class="mono">NEXT</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </article>
+  </section>
+
+  <!-- ---------- 05 第三章 ---------- -->
+  <section class="slide" data-pos="next" data-off="3" data-num="03" data-title="第三章 · 糟糕的返程" data-sec="五个章节" aria-label="第三章 糟糕的返程">
+    <article class="card">
+      <header class="card__top">
+        <span class="strip"><span class="strip__p"><i></i></span><span class="strip__t"><b>03</b>五章 · 第三章</span></span>
+        <div class="card__tools">
+          <span class="card__pg mono"></span>
+          <button class="card__home" data-go="0" aria-label="回到封面">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            首页
+          </button>
+        </div>
+      </header>
+
+      <div class="card__body">
+        <div class="ch">
+          <div class="ch__card">
+            <span class="ch__tape" aria-hidden="true"></span>
+            <p class="ch__idx mono">CHAPTER</p>
+            <p class="ch__no">03</p>
+            <p class="ch__time">14:00</p>
+            <p class="ch__place">深港高铁站 · 下午</p>
+            <span class="ch__stamp">剥夺与秩序</span>
+            <p class="ch__evi mono">EVIDENCE 03 / 05</p>
+          </div>
+          <div class="ch__main">
+            <h3 class="ch__title">糟糕的返程<em class="mono">RETURN</em></h3>
+            <p class="ch__what">你要坐高铁回去，却发现通行证忘带了。扶梯在维修，闸机对下手轻重有意见，安检换了新规定，行李被别人压在最底下。</p>
+            <div class="ch__why">
+              <p class="lab mono">恐怖在哪</p>
+              <p>它让熟悉的东西一样样失效：攻略 App 一直在「重新规划中」，昨天可行的做法今天不行。第二遍玩，规则不是变难，而是允许你做的事变少了。</p>
+            </div>
+            <div class="ch__do">
+              <p class="lab lab--arrow mono">你会做什么</p>
+              <p>每件糟心事让「黑化值」+1，只增不减。屏幕角落那匹线稿小马的眼睛会跟着一点点变红；满 10 点，它站起来。</p>
+            </div>
+            <ul class="ch__keys">
+              <li>忘带的通行证</li><li>线稿小马</li><li>攻略 App</li><li>散落的行李</li><li>野路子市场</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <button class="card__next" data-dir="1" aria-label="下一页"><span class="mono">NEXT</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </article>
+  </section>
+
+  <!-- ---------- 06 第四章 ---------- -->
+  <section class="slide" data-pos="next" data-off="3" data-num="04" data-title="第四章 · 无法沟通的出租车" data-sec="五个章节" aria-label="第四章 无法沟通的出租车">
+    <article class="card">
+      <header class="card__top">
+        <span class="strip strip--alt"><span class="strip__p"><i></i></span><span class="strip__t"><b>03</b>五章 · 第四章</span></span>
+        <div class="card__tools">
+          <span class="card__pg mono"></span>
+          <button class="card__home" data-go="0" aria-label="回到封面">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            首页
+          </button>
+        </div>
+      </header>
+
+      <div class="card__body">
+        <div class="ch ch--rev">
+          <div class="ch__card">
+            <span class="ch__tape" aria-hidden="true"></span>
+            <p class="ch__idx mono">CHAPTER</p>
+            <p class="ch__no">04</p>
+            <p class="ch__time">17:00</p>
+            <p class="ch__place">的士车厢 · 雨夜</p>
+            <span class="ch__stamp">沟通恐怖</span>
+            <p class="ch__evi mono">EVIDENCE 04 / 05</p>
+          </div>
+          <div class="ch__main">
+            <h3 class="ch__title">无法沟通的出租车<em class="mono">THE RIDE</em></h3>
+            <p class="ch__what">雨夜打车。导航把你带去一个又一个「指定上车点」，红色标记在屏幕上一闪一闪。好不容易上了车，司机全程冷脸沉默，最后还提前把你放下车。</p>
+            <div class="ch__why">
+              <p class="lab mono">恐怖在哪</p>
+              <p>一种你听得见每个字、却完全无法协商的对话。结算时你才发现，这一晚的步行记录加起来是 1200 米——你一步车都没坐上。</p>
+            </div>
+            <div class="ch__do">
+              <p class="lab lab--arrow mono">你会做什么</p>
+              <p>看后视镜，看计价器，看他不回头的背影。你没有任何选项能让他改变主意。</p>
+            </div>
+            <ul class="ch__keys">
+              <li>后视镜</li><li>计价器</li><li>红色上车点</li><li>结算单</li><li>不说话的司机</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <button class="card__next" data-dir="1" aria-label="下一页"><span class="mono">NEXT</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </article>
+  </section>
+
+  <!-- ---------- 07 第五章 ---------- -->
+  <section class="slide" data-pos="next" data-off="3" data-num="05" data-title="第五章 · 有落" data-sec="五个章节" aria-label="第五章 有落">
+    <article class="card">
+      <header class="card__top">
+        <span class="strip"><span class="strip__p"><i></i></span><span class="strip__t"><b>03</b>五章 · 第五章</span></span>
+        <div class="card__tools">
+          <span class="card__pg mono"></span>
+          <button class="card__home" data-go="0" aria-label="回到封面">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            首页
+          </button>
+        </div>
+      </header>
+
+      <div class="card__body">
+        <div class="ch">
+          <div class="ch__card">
+            <span class="ch__tape" aria-hidden="true"></span>
+            <p class="ch__idx mono">CHAPTER</p>
+            <p class="ch__no">05</p>
+            <p class="ch__time">19:00</p>
+            <p class="ch__place">绿顶专线小巴 · 深夜</p>
+            <span class="ch__stamp">存在恐怖</span>
+            <p class="ch__evi mono">EVIDENCE 05 / 05</p>
+          </div>
+          <div class="ch__main">
+            <h3 class="ch__title">有落<em class="mono">STOP REQUESTED</em></h3>
+            <p class="ch__what">深夜，你上了一辆绿顶专线小巴。线路是对的，报站屏是亮的，落车钟就在手边。可它还是把你带去了一个不该存在的地方。</p>
+            <div class="ch__why">
+              <p class="lab mono">恐怖在哪</p>
+              <p>别人的钟一按，全车都「叮」。你按下去，没有声音。这不是没人听见你，是你根本没能发出声音——这是全作从「社交恐怖」走到「存在恐怖」的最后一站。</p>
+            </div>
+            <div class="ch__do">
+              <p class="lab lab--arrow mono">你会做什么</p>
+              <p>按住鼠标来模拟音量。按得越轻，钟越不响；按到底，也只有一声很远的回音。</p>
+            </div>
+            <ul class="ch__keys">
+              <li>落车钟</li><li>八达通 HK$8.9</li><li>报站屏</li><li>霓虹招牌循环</li><li>同款化的乘客</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <button class="card__next" data-dir="1" aria-label="下一页"><span class="mono">NEXT</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </article>
+  </section>
+
+  <!-- ---------- 08 玩法 ---------- -->
+  <section class="slide" data-pos="next" data-off="3" data-title="怎么玩" data-sec="玩法" aria-label="怎么玩">
+    <article class="card">
+      <header class="card__top">
+        <span class="strip strip--alt"><span class="strip__p"><i></i></span><span class="strip__t"><b>04</b>怎么玩</span></span>
+        <div class="card__tools">
+          <span class="card__pg mono"></span>
+          <button class="card__home" data-go="0" aria-label="回到封面">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            首页
+          </button>
+        </div>
+      </header>
+
+      <div class="card__body">
+        <div class="head__body">
+          <h2 class="head__title">你只能走、看，<em>和开口</em></h2>
+          <p class="head__note">操作被压到最低：移动、视角、交互、发声。没有任何需要练熟的技巧，也没有可以靠操作绕过的难关——你只需要注意，然后决定要不要开口。</p>
+        </div>
+
+        <div class="pl__grid">
+          <article class="pl__item">
+            <p class="pl__no mono">01</p>
+            <h3>走、看、交互</h3>
+            <p>第一人称。没有武器，没有体力条，没有背包。能做的只有走过去、看清楚，然后按下那一个交互键。</p>
+          </article>
+          <article class="pl__item">
+            <p class="pl__no mono">02</p>
+            <h3>语言本身就是障碍</h3>
+            <p>NPC 讲粤语原声，字幕给普通话释义。有些话你听得懂，有些听懂了也答不上——语音没有可选项，你只能在场。</p>
+          </article>
+          <article class="pl__item">
+            <p class="pl__no mono">03</p>
+            <h3>没有失败状态</h3>
+            <p>不会死，不会 Game Over，不会读档。你只会被留在一个更糟的处境里，然后继续把这件事办完。</p>
+          </article>
+          <article class="pl__item">
+            <p class="pl__no mono">04</p>
+            <h3>五章各自成立</h3>
+            <p>任意顺序进入，单章 8—15 分钟，不共享进度。任何一章单独拿出来，都是一份完整可玩的体验。</p>
+          </article>
+        </div>
+
+        <div class="sys">
+          <p class="sys__head mono">三个贯穿全作的系统 ／ SYSTEMS</p>
+
+          <article class="sys__item">
+            <div class="sys__box" aria-hidden="true">
+              <span class="sys__tab mono">AUDIO LAYERS</span>
+              <div class="aud">
+                <div class="aud__row"><span class="aud__label mono">电视新闻</span><i class="aud__bar" style="--w:100%"></i></div>
+                <div class="aud__row"><span class="aud__label mono">吊扇吱呀</span><i class="aud__bar" style="--w:74%"></i></div>
+                <div class="aud__row"><span class="aud__label mono">四人咀嚼</span><i class="aud__bar" style="--w:48%"></i></div>
+                <div class="aud__row"><span class="aud__label mono">一切声音</span><i class="aud__bar" style="--w:22%"></i></div>
+                <div class="aud__row aud__row--dead"><span class="aud__label mono">寂静 ＋ 耳鸣</span><i class="aud__bar" style="--w:3%"></i></div>
+                <p class="aud__foot mono">↓ 四次支付失败，逐层剥离，不可逆</p>
+              </div>
+            </div>
+            <div class="sys__text">
+              <p class="sys__tag mono">系统 01 ／ 第一章</p>
+              <h3>环境音分层剥离</h3>
+              <p>冰室里本来是四层声音：电视新闻、吊扇、邻桌的咀嚼、以及背景的一切。每失败一次支付，就永久抽走一层，顺序不可逆。到最后只剩寂静和耳鸣——观众的耳朵先于主角知道事情不对。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <button class="card__next" data-dir="1" aria-label="下一页"><span class="mono">NEXT</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </article>
+  </section>
+
+  <!-- ---------- 09 系统 ---------- -->
+  <section class="slide" data-pos="next" data-off="3" data-title="黑化值 · 色温" data-sec="玩法" aria-label="三个系统">
+    <article class="card">
+      <header class="card__top">
+        <span class="strip"><span class="strip__p"><i></i></span><span class="strip__t"><b>04</b>系统 · 黑化与色温</span></span>
+        <div class="card__tools">
+          <span class="card__pg mono"></span>
+          <button class="card__home" data-go="0" aria-label="回到封面">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            首页
+          </button>
+        </div>
+      </header>
+
+      <div class="card__body">
+        <div class="sys sys--solo">
+          <article class="sys__item">
+            <div class="sys__box" aria-hidden="true">
+              <span class="sys__tab mono">DARKNESS</span>
+              <div class="dark">
+                <svg class="dark__eye" viewBox="0 0 132 64">
+                  <path class="eye-outline" d="M8 32 C 32 8, 100 8, 124 32 C 100 56, 32 56, 8 32 Z"/>
+                  <circle class="eye-iris" cx="66" cy="32" r="12"/>
+                  <circle class="eye-pupil" cx="66" cy="32" r="4.4"/>
+                </svg>
+                <div class="dark__segs"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+                <p class="dark__label mono">黑化值 10 / 10 ｜ 眼睛红度 100%</p>
+              </div>
+            </div>
+            <div class="sys__text">
+              <p class="sys__tag mono">系统 02 ／ 第三章</p>
+              <h3>黑化值 · 线稿小马</h3>
+              <p>第三章里，每件糟心事让黑化值 +1，只增不减，本章内独立计数。它是抽象数字，但有一个可见的化身：屏幕角落那匹线稿小马，眼睛的红度等于黑化值 × 10%。满 10 点，全红，它站起来。</p>
+            </div>
+          </article>
+
+          <article class="sys__item">
+            <div class="sys__box" aria-hidden="true">
+              <span class="sys__tab mono">COLOR GRADE</span>
+              <div class="grade">
+                <span class="grade__chip" style="--c:#C98B48"><i></i><em class="mono">暖黄</em></span>
+                <span class="grade__chip" style="--c:#7E8C74"><i></i><em class="mono">微冷</em></span>
+                <span class="grade__chip" style="--c:#3E5A56"><i></i><em class="mono">脏青</em></span>
+                <span class="grade__chip" style="--c:#1E4A3E"><i></i><em class="mono">青绿</em></span>
+                <span class="grade__arrow">→</span>
+              </div>
+            </div>
+            <div class="sys__text">
+              <p class="sys__tag mono">系统 03 ／ 全五章</p>
+              <h3>色温随情绪抽干</h3>
+              <p>同一个空间，四档色温。开场是暖黄，随着事情变得不对劲，暖色被一层层抽走：微冷、脏青、病态青绿。恐怖不是突然出现的，是你回头才发现暖黄已经不见了。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <button class="card__next" data-dir="1" aria-label="下一页"><span class="mono">NEXT</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </article>
+  </section>
+
+  <!-- ---------- 10 实机 ---------- -->
+  <section class="slide" data-pos="next" data-off="3" data-title="画面与实机" data-sec="画面" aria-label="画面与实机">
+    <article class="card">
+      <header class="card__top">
+        <span class="strip strip--alt"><span class="strip__p"><i></i></span><span class="strip__t"><b>05</b>画面与实机</span></span>
+        <div class="card__tools">
+          <span class="card__pg mono"></span>
+          <button class="card__home" data-go="0" aria-label="回到封面">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            首页
+          </button>
+        </div>
+      </header>
+
+      <div class="card__body card__body--center">
+        <div class="head__body head__body--narrow">
+          <h2 class="head__title">低多边形的<em>湿气</em></h2>
+          <p class="head__note">低模几何、块状结构、低分辨率贴图加轻颗粒。冷暗低饱和的底子上只给一束暖光，其余交给暗角。界面统一是线索板：暗底、红绳、米白标签纸。</p>
+        </div>
+
+        <figure class="vid">
+          <span class="vid__sticker">REC<span>实机流程</span></span>
+          <div class="vid__paper">
+            <div class="vid__frame" id="vidFrame">
+              <video id="vid" poster="assets/img/scene-05.jpg" preload="metadata" playsinline muted loop>
+                <source src="assets/video/gameplay.mp4" type="video/mp4">
+                你的浏览器不支持内嵌视频。
+              </video>
+              <button class="vid__play" id="vidPlay" aria-label="播放实机录像">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+                <span class="mono">PLAY ／ 实机流程</span>
+              </button>
+            </div>
+            <div class="vid__bar">
+              <button class="vid__toggle" id="vidToggle" aria-label="播放或暂停">
+                <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+                <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z"/></svg>
+              </button>
+              <div class="vid__track" id="vidTrack" role="slider" tabindex="0" aria-label="播放进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span class="vid__fill" id="vidFill"></span>
+              </div>
+              <span class="vid__time mono" id="vidTime">00:00 / 02:49</span>
+              <button class="vid__mute" id="vidMute" aria-label="打开声音">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="wave" d="M17 8.5a5 5 0 010 7"/><path class="wave" d="M19.5 6a8.5 8.5 0 010 12"/></svg>
+              </button>
+            </div>
+            <p class="vid__cap">第一章 CASH ONLY 实机流程 ／ 开发中版本，画面非最终效果</p>
+          </div>
+        </figure>
+      </div>
+
+      <button class="card__next" data-dir="1" aria-label="下一页"><span class="mono">NEXT</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </article>
+  </section>
+
+  <!-- ---------- 11 画廊 ---------- -->
+  <section class="slide" data-pos="next" data-off="3" data-title="开发中画面" data-sec="画面" aria-label="开发中画面">
+    <article class="card">
+      <header class="card__top">
+        <span class="strip"><span class="strip__p"><i></i></span><span class="strip__t"><b>05</b>开发中画面</span></span>
+        <div class="card__tools">
+          <span class="card__pg mono"></span>
+          <button class="card__home" data-go="0" aria-label="回到封面">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            首页
+          </button>
+        </div>
+      </header>
+
+      <div class="card__body">
+        <div class="shots">
+        <div class="gal">
+          <figure class="ph ph--wide">
+            <div class="ph__box"><div class="ph__mat">
+              <img src="assets/img/scene-01.jpg" alt="冰室收银台前，老板笑着，台面下方贴着一块「只收现金」的红牌" width="840" height="480" loading="lazy">
+              <span class="ph__chip">第一章</span>
+            </div></div>
+            <figcaption class="ph__cap">收银台后那张红纸，从第一帧就在</figcaption>
+          </figure>
+
+          <figure class="ph">
+            <div class="ph__box"><div class="ph__mat">
+              <img src="assets/img/scene-03.jpg" alt="色温被抽干后的冰室，整间店吞进红色" width="840" height="462" loading="lazy">
+              <span class="ph__chip">高潮</span>
+            </div></div>
+            <figcaption class="ph__cap">暖色被抽干，画面吞进红色</figcaption>
+          </figure>
+
+          <figure class="ph">
+            <div class="ph__box"><div class="ph__mat">
+              <img src="assets/img/scene-04.jpg" alt="低角度看向冰室天花板与卡座" width="840" height="480" loading="lazy">
+              <span class="ph__chip">场景</span>
+            </div></div>
+            <figcaption class="ph__cap">低机位、压低的层高与四角暗角</figcaption>
+          </figure>
+
+          <figure class="ph">
+            <div class="ph__box"><div class="ph__mat">
+              <img src="assets/img/scene-05.jpg" alt="木柜台、剥落的墙面与墙上旧海报" width="840" height="480" loading="lazy">
+              <span class="ph__chip">场景</span>
+            </div></div>
+            <figcaption class="ph__cap">剥落墙面、旧海报、钠灯橙高光</figcaption>
+          </figure>
+
+          <figure class="ph">
+            <div class="ph__box"><div class="ph__mat">
+              <img src="assets/img/ending.jpg" alt="结束页：撕纸、红色印章与感谢游玩" width="864" height="472" loading="lazy">
+              <span class="ph__chip">界面</span>
+            </div></div>
+            <figcaption class="ph__cap">结束页 ／ 撕纸 ＋ 红色印章</figcaption>
+          </figure>
+        </div>
+
+        <div class="art">
+          <p class="art__head mono">美术方向 ／ ART DIRECTION</p>
+          <dl>
+            <div><dt>建模</dt><dd>低多边形、几何块状，边缘少倒角；细节靠贴图而不是高模</dd></div>
+            <div><dt>纹理</dt><dd>低分辨率加轻颗粒噪点，做旧：污渍、霉斑、剥落</dd></div>
+            <div><dt>光影</dt><dd>冷暗低饱和，单一暖光源引导视线，四角压暗</dd></div>
+            <div><dt>调色</dt><dd>青绿阴影配钠灯橙高光，从脏青到暗黄，随情绪递进</dd></div>
+            <div><dt>角色</dt><dd>第一人称只露手；NPC 表情可以开到不合常理的档位</dd></div>
+            <div><dt>界面</dt><dd>统一线索板语言：暗底 ＋ 红绳 ＋ 米白标签纸</dd></div>
+          </dl>
+        </div>
+        </div>
+      </div>
+
+      <button class="card__next" data-dir="1" aria-label="下一页"><span class="mono">NEXT</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </article>
+  </section>
+
+  <!-- ---------- 12 制作 ---------- -->
+  <section class="slide" data-pos="next" data-off="3" data-title="关于这个项目" data-sec="制作" aria-label="关于这个项目">
+    <article class="card">
+      <header class="card__top">
+        <span class="strip strip--alt"><span class="strip__p"><i></i></span><span class="strip__t"><b>06</b>关于这个项目</span></span>
+        <div class="card__tools">
+          <span class="card__pg mono"></span>
+          <button class="card__home" data-go="0" aria-label="回到封面">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            首页
+          </button>
+        </div>
+      </header>
+
+      <div class="card__body">
+        <div class="head__body">
+          <h2 class="head__title">一份可以被<em>玩</em>的设计文档</h2>
+          <p class="head__note">它最初是为了回答一个问题：能不能不用怪物、不用血腥、不用跳吓，只靠「流程不顺」这件事本身，让人坐立不安。五章就是五次不同的回答。</p>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__main">
+            <p class="body">《疯狂的港硕》目前是一个学生主导的独立项目。第一章「只收现金」已经跑通完整实机流程（包括上一页那段约 2 分 50 秒的实机录制）；其余四章处于设计与灰盒阶段，场景与谜题会随测试继续改。</p>
+            <p class="body">欢迎把它当作一份可以被<b>玩</b>的设计文档来看：五个场景、三套系统、一条从上午九点走到傍晚七点的时间线。</p>
+
+            <div class="board">
+              <p class="board__head mono">开发状态 ／ 五章进度</p>
+              <ul>
+                <li class="st st--on"><span class="st__dot" aria-hidden="true"></span><b class="mono">CH 01</b><i>只收现金</i><em>可完整游玩，实机流程已跑通</em></li>
+                <li class="st st--mid"><span class="st__dot" aria-hidden="true"></span><b class="mono">CH 02</b><i>取不走的快递</i><em>灰盒 ＋ 交互逻辑</em></li>
+                <li class="st st--mid"><span class="st__dot" aria-hidden="true"></span><b class="mono">CH 03</b><i>糟糕的返程</i><em>灰盒 ＋ 系统验证</em></li>
+                <li class="st"><span class="st__dot" aria-hidden="true"></span><b class="mono">CH 04</b><i>无法沟通的出租车</i><em>场景设计中</em></li>
+                <li class="st"><span class="st__dot" aria-hidden="true"></span><b class="mono">CH 05</b><i>有落</i><em>场景设计中</em></li>
+              </ul>
+            </div>
+          </div>
+
+          <aside class="filecard" aria-label="项目信息">
+            <span class="tape" aria-hidden="true"></span>
+            <p class="filecard__head mono">PROFILE ／ 项目信息</p>
+            <dl class="filecard__list">
+              <div><dt>名称</dt><dd>疯狂的港硕 · CRAZY MASTER</dd></div>
+              <div><dt>类型</dt><dd>第一人称心理恐怖</dd></div>
+              <div><dt>引擎</dt><dd>Unity · C#</dd></div>
+              <div><dt>章节</dt><dd>五章 · 各自独立</dd></div>
+              <div><dt>货币</dt><dd>HK$ 港币（现金 · 移动支付）</dd></div>
+              <div><dt>语音</dt><dd>粤语原声 ＋ 普通话释义字幕</dd></div>
+              <div><dt>文档</dt><dd>完整制作文档 v1.3</dd></div>
+              <div><dt>更新</dt><dd>2026.11.30</dd></div>
+            </dl>
+            <p class="filecard__foot mono">无战斗 · 无死亡 · 无血腥 · 无跳吓</p>
+          </aside>
+        </div>
+      </div>
+
+      <button class="card__next" data-dir="1" aria-label="下一页"><span class="mono">NEXT</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </article>
+  </section>
+
+  <!-- ---------- 13 收尾 ---------- -->
+  <section class="slide" data-pos="next" data-off="3" data-title="今天还很长" data-sec="收尾" aria-label="收尾">
+    <article class="card card--outro">
+      <div class="card__inner outro__inner">
+        <div class="outro__glow" aria-hidden="true"></div>
+        <span class="spark spark--d" aria-hidden="true"></span>
+        <span class="spark spark--e" aria-hidden="true"></span>
+
+        <div class="outro__paper">
+          <span class="outro__clip" aria-hidden="true"><i></i></span>
+          <p class="outro__kicker mono">ONE DAY ／ 09:00 — 19:00</p>
+          <h2 class="outro__title">今天还很长</h2>
+          <p class="outro__sub">五件事，五个走不出去的时辰。<br>一切从那张「只收现金」的红纸开始。</p>
+          <div class="outro__actions">
+            <button class="btn btn--red" data-go="3">从第一章读起</button>
+            <button class="btn btn--line" data-go="10">再看一遍实机</button>
+          </div>
+          <p class="outro__foot mono">本页为非商业的学生项目介绍页 ／ 完整制作文档 v1.3 ／ 2026.11.30</p>
+        </div>
+
+        <svg class="burst" viewBox="0 0 200 200" aria-hidden="true">
+          <path d="M100 6 l9 22 18-16 3 24 23-9 -5 24 25 0 -13 20 24 8 -20 14 19 16 -23 7 11 22 -24 1 3 24 -21-12 -8 23 -14-20 -16 18 -6-24 -22 9 4-24 -24-1 14-20 -22-11 20-13 -18-16 23-6 -8-23 24 2z"
+                fill="#E01B24" stroke="#0A0A0A" stroke-width="4" stroke-linejoin="round"/>
+          <text x="100" y="90" text-anchor="middle" font-family="Jollybe, sans-serif" font-size="29" fill="#F6F2E8">CRAZY</text>
+          <text x="100" y="116" text-anchor="middle" font-family="Jollybe, sans-serif" font-size="25" fill="#F6F2E8">MASTER</text>
+        </svg>
+      </div>
+
+      <button class="card__next card__next--home" data-go="0" aria-label="回到封面"><span class="mono">BACK TO TOP</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </article>
+  </section>
+
+</main>
+
+<!-- ============ 底部导览 ============ -->
+<footer class="dock" id="dock">
+  <div class="dock__inner">
+    <button class="dock__home" data-go="0" aria-label="回到封面">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 7.5 L8 2.5 l5.5 5M4.2 7v6.2h7.6V7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <div class="dock__rail" id="dockRail" role="tablist" aria-label="页面导览"></div>
+
+    <p class="dock__label">
+      <span class="dock__no mono" id="dockNo">00</span>
+      <span class="dock__name" id="dockName">封面</span>
+    </p>
+
+    <div class="dock__arrows">
+      <button class="arrow" data-dir="-1" aria-label="上一页">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="arrow" data-dir="1" aria-label="下一页">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="dock__prog" aria-hidden="true"><i id="dockProg"></i></div>
+</footer>
+
+<!-- ============ 目录 ============ -->
+<div class="toc" id="toc" role="dialog" aria-modal="true" aria-label="页面目录" hidden>
+  <div class="toc__scrim" data-toc-close></div>
+  <div class="toc__panel">
+    <header class="toc__head">
+      <p class="toc__title mono">CONTENTS ／ 目录</p>
+      <button class="toc__close" data-toc-close aria-label="关闭目录">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+    <div class="toc__grid" id="tocGrid"></div>
+  </div>
+</div>
+
+<!-- 无 JS 兜底 -->
+<div class="deck__fallback">
+  <p>这个页面用卡片翻页方式呈现，需要开启 JavaScript。以下是全部内容的顺序：封面／这是什么游戏／故事／五章（只收现金、取不走的快递、糟糕的返程、无法沟通的出租车、有落）／怎么玩／画面与实机／关于这个项目。</p>
+</div>
+
+<script src="assets/js/main.js?v=20261204f"></script>
+</body>
+</html>
